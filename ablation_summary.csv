@@ -1,0 +1,5 @@
+Metric,Value
+Total Test Cases,20.0
+Middle Pivot Faster,17.0
+Random Pivot Faster,3.0
+Wilcoxon P-value,6.29425048828125e-05
